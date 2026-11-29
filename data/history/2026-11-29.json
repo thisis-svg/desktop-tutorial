@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-29",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "ブルーインパルス",
+          "posts": 3200,
+          "views": 14000000,
+          "url": "https://www.tiktok.com/tag/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB%E3%82%B9",
+          "change": "up",
+          "delta": 2,
+          "streak": 3
+        },
+        {
+          "rank": 2,
+          "name": "美容好き",
+          "posts": 1400,
+          "views": 2600000,
+          "url": "https://www.tiktok.com/tag/%E7%BE%8E%E5%AE%B9%E5%A5%BD%E3%81%8D",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "おすすめ載りたい",
+          "posts": 1500,
+          "views": 1700000,
+          "url": "https://www.tiktok.com/tag/%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E8%BC%89%E3%82%8A%E3%81%9F%E3%81%84",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "happythanksgiving",
+          "posts": 255200,
+          "views": 288100000,
+          "url": "https://www.tiktok.com/tag/happythanksgiving",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 2,
+          "name": "thanksgiving",
+          "posts": 800600,
+          "views": 2800000000,
+          "url": "https://www.tiktok.com/tag/thanksgiving",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
+        },
+        {
+          "rank": 3,
+          "name": "mylivejourney",
+          "posts": 14100,
+          "views": 24500000,
+          "url": "https://www.tiktok.com/tag/mylivejourney",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}
