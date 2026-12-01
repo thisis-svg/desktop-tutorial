@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "音楽好き",
+          "posts": 2100,
+          "views": 2300000,
+          "url": "https://www.tiktok.com/tag/%E9%9F%B3%E6%A5%BD%E5%A5%BD%E3%81%8D",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "nature",
+          "posts": 8400,
+          "views": 13800000,
+          "url": "https://www.tiktok.com/tag/nature",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "おすすめ載りたい",
+          "posts": 2000,
+          "views": 1800000,
+          "url": "https://www.tiktok.com/tag/%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E8%BC%89%E3%82%8A%E3%81%9F%E3%81%84",
+          "change": "down",
+          "delta": 1,
+          "streak": 3
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "happythanksgiving",
+          "posts": 260300,
+          "views": 348900000,
+          "url": "https://www.tiktok.com/tag/happythanksgiving",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 2,
+          "name": "mylivejourney",
+          "posts": 19300,
+          "views": 34200000,
+          "url": "https://www.tiktok.com/tag/mylivejourney",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 3,
+          "name": "theyearinentertainment",
+          "posts": 14800,
+          "views": 94900000,
+          "url": "https://www.tiktok.com/tag/theyearinentertainment",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}

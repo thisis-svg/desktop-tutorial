@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 11:31 JST",
-  "date": "2026-11-30",
+  "updated_at": "2026-12-01 18:46 JST",
+  "date": "2026-12-01",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -10,30 +10,30 @@
         {
           "rank": 1,
           "name": "音楽好き",
-          "posts": 1900,
-          "views": 2000000,
+          "posts": 2100,
+          "views": 2300000,
           "url": "https://www.tiktok.com/tag/%E9%9F%B3%E6%A5%BD%E5%A5%BD%E3%81%8D",
-          "change": "new",
-          "streak": 1
-        },
-        {
-          "rank": 2,
-          "name": "おすすめ載りたい",
-          "posts": 1700,
-          "views": 1800000,
-          "url": "https://www.tiktok.com/tag/%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E8%BC%89%E3%82%8A%E3%81%9F%E3%81%84",
-          "change": "up",
-          "delta": 1,
+          "change": "same",
           "streak": 2
         },
         {
-          "rank": 3,
-          "name": "ゲームスターズ",
-          "posts": 2500,
-          "views": 46500000,
-          "url": "https://www.tiktok.com/tag/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA",
+          "rank": 2,
+          "name": "nature",
+          "posts": 8400,
+          "views": 13800000,
+          "url": "https://www.tiktok.com/tag/nature",
           "change": "new",
           "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "おすすめ載りたい",
+          "posts": 2000,
+          "views": 1800000,
+          "url": "https://www.tiktok.com/tag/%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E8%BC%89%E3%82%8A%E3%81%9F%E3%81%84",
+          "change": "down",
+          "delta": 1,
+          "streak": 3
         }
       ],
       "songs": []
@@ -43,31 +43,29 @@
         {
           "rank": 1,
           "name": "happythanksgiving",
-          "posts": 259700,
-          "views": 331600000,
+          "posts": 260300,
+          "views": 348900000,
           "url": "https://www.tiktok.com/tag/happythanksgiving",
           "change": "same",
-          "streak": 2
+          "streak": 3
         },
         {
           "rank": 2,
           "name": "mylivejourney",
-          "posts": 16600,
-          "views": 29600000,
+          "posts": 19300,
+          "views": 34200000,
           "url": "https://www.tiktok.com/tag/mylivejourney",
-          "change": "up",
-          "delta": 1,
-          "streak": 2
+          "change": "same",
+          "streak": 3
         },
         {
           "rank": 3,
-          "name": "thanksgiving",
-          "posts": 819400,
-          "views": 3100000000,
-          "url": "https://www.tiktok.com/tag/thanksgiving",
-          "change": "down",
-          "delta": 1,
-          "streak": 3
+          "name": "theyearinentertainment",
+          "posts": 14800,
+          "views": 94900000,
+          "url": "https://www.tiktok.com/tag/theyearinentertainment",
+          "change": "new",
+          "streak": 1
         }
       ],
       "songs": []
