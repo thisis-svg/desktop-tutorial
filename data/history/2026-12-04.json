@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "relax",
+          "posts": 3000,
+          "views": 4900000,
+          "url": "https://www.tiktok.com/tag/relax",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 2,
+          "name": "映画好き",
+          "posts": 2000,
+          "views": 4200000,
+          "url": "https://www.tiktok.com/tag/%E6%98%A0%E7%94%BB%E5%A5%BD%E3%81%8D",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
+        },
+        {
+          "rank": 3,
+          "name": "nature",
+          "posts": 8200,
+          "views": 13600000,
+          "url": "https://www.tiktok.com/tag/nature",
+          "change": "down",
+          "delta": 1,
+          "streak": 2
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "happythanksgiving",
+          "posts": 256300,
+          "views": 362500000,
+          "url": "https://www.tiktok.com/tag/happythanksgiving",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "lunchinmycity",
+          "posts": 38500,
+          "views": 55600000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "theapothecarydiaries",
+          "posts": 32400,
+          "views": 33500000,
+          "url": "https://www.tiktok.com/tag/theapothecarydiaries",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}

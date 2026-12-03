@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 01:38 JST",
-  "date": "2026-12-03",
+  "updated_at": "2026-12-04 06:07 JST",
+  "date": "2026-12-04",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -9,30 +9,32 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "旅行好き",
-          "posts": 2000,
-          "views": 3300000,
-          "url": "https://www.tiktok.com/tag/%E6%97%85%E8%A1%8C%E5%A5%BD%E3%81%8D",
+          "name": "relax",
+          "posts": 3000,
+          "views": 4900000,
+          "url": "https://www.tiktok.com/tag/relax",
           "change": "new",
           "streak": 1
         },
         {
           "rank": 2,
-          "name": "nature",
-          "posts": 8200,
-          "views": 13800000,
-          "url": "https://www.tiktok.com/tag/nature",
-          "change": "same",
-          "streak": 1
+          "name": "映画好き",
+          "posts": 2000,
+          "views": 4200000,
+          "url": "https://www.tiktok.com/tag/%E6%98%A0%E7%94%BB%E5%A5%BD%E3%81%8D",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
         },
         {
           "rank": 3,
-          "name": "映画好き",
-          "posts": 1800,
-          "views": 4300000,
-          "url": "https://www.tiktok.com/tag/%E6%98%A0%E7%94%BB%E5%A5%BD%E3%81%8D",
-          "change": "new",
-          "streak": 1
+          "name": "nature",
+          "posts": 8200,
+          "views": 13600000,
+          "url": "https://www.tiktok.com/tag/nature",
+          "change": "down",
+          "delta": 1,
+          "streak": 2
         }
       ],
       "songs": []
@@ -42,28 +44,27 @@
         {
           "rank": 1,
           "name": "happythanksgiving",
-          "posts": 259400,
-          "views": 356600000,
+          "posts": 256300,
+          "views": 362500000,
           "url": "https://www.tiktok.com/tag/happythanksgiving",
           "change": "same",
-          "streak": 1
+          "streak": 2
         },
         {
           "rank": 2,
-          "name": "theyearinentertainment",
-          "posts": 19900,
-          "views": 121500000,
-          "url": "https://www.tiktok.com/tag/theyearinentertainment",
-          "change": "up",
-          "delta": 1,
+          "name": "lunchinmycity",
+          "posts": 38500,
+          "views": 55600000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "new",
           "streak": 1
         },
         {
           "rank": 3,
-          "name": "aaronrodgers",
-          "posts": 12300,
-          "views": 188600000,
-          "url": "https://www.tiktok.com/tag/aaronrodgers",
+          "name": "theapothecarydiaries",
+          "posts": 32400,
+          "views": 33500000,
+          "url": "https://www.tiktok.com/tag/theapothecarydiaries",
           "change": "new",
           "streak": 1
         }
