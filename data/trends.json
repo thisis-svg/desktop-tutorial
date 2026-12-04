@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 06:07 JST",
+  "updated_at": "2026-12-04 19:34 JST",
   "date": "2026-12-04",
   "period_days": 7,
   "source": "TikTok Creative Center",
@@ -9,32 +9,30 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "relax",
-          "posts": 3000,
-          "views": 4900000,
-          "url": "https://www.tiktok.com/tag/relax",
+          "name": "12月",
+          "posts": 1400,
+          "views": 3100000,
+          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
           "change": "new",
           "streak": 1
         },
         {
           "rank": 2,
-          "name": "映画好き",
-          "posts": 2000,
-          "views": 4200000,
-          "url": "https://www.tiktok.com/tag/%E6%98%A0%E7%94%BB%E5%A5%BD%E3%81%8D",
-          "change": "up",
-          "delta": 1,
-          "streak": 2
+          "name": "阿部亮平",
+          "posts": 1500,
+          "views": 7300000,
+          "url": "https://www.tiktok.com/tag/%E9%98%BF%E9%83%A8%E4%BA%AE%E5%B9%B3",
+          "change": "new",
+          "streak": 1
         },
         {
           "rank": 3,
-          "name": "nature",
-          "posts": 8200,
-          "views": 13600000,
-          "url": "https://www.tiktok.com/tag/nature",
-          "change": "down",
-          "delta": 1,
-          "streak": 2
+          "name": "december",
+          "posts": 1200,
+          "views": 2600000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "new",
+          "streak": 1
         }
       ],
       "songs": []
@@ -43,28 +41,28 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "happythanksgiving",
-          "posts": 256300,
-          "views": 362500000,
-          "url": "https://www.tiktok.com/tag/happythanksgiving",
-          "change": "same",
-          "streak": 2
+          "name": "spotifywrapped",
+          "posts": 124000,
+          "views": 207400000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "new",
+          "streak": 1
         },
         {
           "rank": 2,
           "name": "lunchinmycity",
-          "posts": 38500,
-          "views": 55600000,
+          "posts": 116900,
+          "views": 102500000,
           "url": "https://www.tiktok.com/tag/lunchinmycity",
           "change": "new",
           "streak": 1
         },
         {
           "rank": 3,
-          "name": "theapothecarydiaries",
-          "posts": 32400,
-          "views": 33500000,
-          "url": "https://www.tiktok.com/tag/theapothecarydiaries",
+          "name": "december1st",
+          "posts": 16700,
+          "views": 21600000,
+          "url": "https://www.tiktok.com/tag/december1st",
           "change": "new",
           "streak": 1
         }
