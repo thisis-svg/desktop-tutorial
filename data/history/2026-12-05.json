@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "12月",
+          "posts": 1500,
+          "views": 3400000,
+          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "december",
+          "posts": 1500,
+          "views": 3000000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
+        },
+        {
+          "rank": 3,
+          "name": "fns歌謡祭",
+          "posts": 1700,
+          "views": 42600000,
+          "url": "https://www.tiktok.com/tag/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "spotifywrapped",
+          "posts": 249600,
+          "views": 512700000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "lunchinmycity",
+          "posts": 193500,
+          "views": 167100000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 3,
+          "name": "theapothecarydiaries",
+          "posts": 39300,
+          "views": 38100000,
+          "url": "https://www.tiktok.com/tag/theapothecarydiaries",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}
