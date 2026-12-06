@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "hungergames",
+          "posts": 3100,
+          "views": 3900000,
+          "url": "https://www.tiktok.com/tag/hungergames",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 2,
+          "name": "12月",
+          "posts": 1600,
+          "views": 3600000,
+          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
+          "change": "down",
+          "delta": 1,
+          "streak": 3
+        },
+        {
+          "rank": 3,
+          "name": "december",
+          "posts": 1600,
+          "views": 3300000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "down",
+          "delta": 1,
+          "streak": 3
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "spotifywrapped",
+          "posts": 293900,
+          "views": 636700000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 2,
+          "name": "lunchinmycity",
+          "posts": 270400,
+          "views": 234800000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 3,
+          "name": "wrapped",
+          "posts": 18100,
+          "views": 56900000,
+          "url": "https://www.tiktok.com/tag/wrapped",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}

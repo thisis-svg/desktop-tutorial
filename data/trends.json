@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 11:48 JST",
-  "date": "2026-12-05",
+  "updated_at": "2026-12-06 11:08 JST",
+  "date": "2026-12-06",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -9,31 +9,32 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "12月",
-          "posts": 1500,
-          "views": 3400000,
-          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
-          "change": "same",
-          "streak": 2
+          "name": "hungergames",
+          "posts": 3100,
+          "views": 3900000,
+          "url": "https://www.tiktok.com/tag/hungergames",
+          "change": "new",
+          "streak": 1
         },
         {
           "rank": 2,
-          "name": "december",
-          "posts": 1500,
-          "views": 3000000,
-          "url": "https://www.tiktok.com/tag/december",
-          "change": "up",
+          "name": "12月",
+          "posts": 1600,
+          "views": 3600000,
+          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
+          "change": "down",
           "delta": 1,
-          "streak": 2
+          "streak": 3
         },
         {
           "rank": 3,
-          "name": "fns歌謡祭",
-          "posts": 1700,
-          "views": 42600000,
-          "url": "https://www.tiktok.com/tag/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD",
-          "change": "new",
-          "streak": 1
+          "name": "december",
+          "posts": 1600,
+          "views": 3300000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "down",
+          "delta": 1,
+          "streak": 3
         }
       ],
       "songs": []
@@ -43,27 +44,27 @@
         {
           "rank": 1,
           "name": "spotifywrapped",
-          "posts": 249600,
-          "views": 512700000,
+          "posts": 293900,
+          "views": 636700000,
           "url": "https://www.tiktok.com/tag/spotifywrapped",
           "change": "same",
-          "streak": 2
+          "streak": 3
         },
         {
           "rank": 2,
           "name": "lunchinmycity",
-          "posts": 193500,
-          "views": 167100000,
+          "posts": 270400,
+          "views": 234800000,
           "url": "https://www.tiktok.com/tag/lunchinmycity",
           "change": "same",
-          "streak": 2
+          "streak": 3
         },
         {
           "rank": 3,
-          "name": "theapothecarydiaries",
-          "posts": 39300,
-          "views": 38100000,
-          "url": "https://www.tiktok.com/tag/theapothecarydiaries",
+          "name": "wrapped",
+          "posts": 18100,
+          "views": 56900000,
+          "url": "https://www.tiktok.com/tag/wrapped",
           "change": "new",
           "streak": 1
         }
