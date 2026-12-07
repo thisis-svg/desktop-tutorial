@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-07",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "リミックス",
+          "posts": 32500,
+          "views": 44300000,
+          "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 2,
+          "name": "december",
+          "posts": 1800,
+          "views": 3600000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "up",
+          "delta": 1,
+          "streak": 4
+        },
+        {
+          "rank": 3,
+          "name": "12月",
+          "posts": 1800,
+          "views": 3900000,
+          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
+          "change": "down",
+          "delta": 1,
+          "streak": 4
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "spotifywrapped",
+          "posts": 325800,
+          "views": 717100000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "same",
+          "streak": 4
+        },
+        {
+          "rank": 2,
+          "name": "lunchinmycity",
+          "posts": 358300,
+          "views": 315800000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "same",
+          "streak": 4
+        },
+        {
+          "rank": 3,
+          "name": "wrapped",
+          "posts": 20400,
+          "views": 63800000,
+          "url": "https://www.tiktok.com/tag/wrapped",
+          "change": "same",
+          "streak": 2
+        }
+      ],
+      "songs": []
+    }
+  }
+}
