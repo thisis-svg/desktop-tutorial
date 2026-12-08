@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 11:19 JST",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08 16:00 JST",
+  "date": "2026-12-08",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -10,31 +10,30 @@
         {
           "rank": 1,
           "name": "リミックス",
-          "posts": 32500,
-          "views": 44300000,
+          "posts": 43400,
+          "views": 56300000,
           "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "jlpt",
+          "posts": 7800,
+          "views": 39100000,
+          "url": "https://www.tiktok.com/tag/jlpt",
           "change": "new",
           "streak": 1
         },
         {
-          "rank": 2,
-          "name": "december",
-          "posts": 1800,
-          "views": 3600000,
-          "url": "https://www.tiktok.com/tag/december",
-          "change": "up",
-          "delta": 1,
-          "streak": 4
-        },
-        {
           "rank": 3,
-          "name": "12月",
-          "posts": 1800,
-          "views": 3900000,
-          "url": "https://www.tiktok.com/tag/12%E6%9C%88",
+          "name": "december",
+          "posts": 2000,
+          "views": 4000000,
+          "url": "https://www.tiktok.com/tag/december",
           "change": "down",
           "delta": 1,
-          "streak": 4
+          "streak": 5
         }
       ],
       "songs": []
@@ -43,30 +42,32 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "spotifywrapped",
-          "posts": 325800,
-          "views": 717100000,
-          "url": "https://www.tiktok.com/tag/spotifywrapped",
-          "change": "same",
-          "streak": 4
+          "name": "lunchinmycity",
+          "posts": 450500,
+          "views": 406400000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "up",
+          "delta": 1,
+          "streak": 5
         },
         {
           "rank": 2,
-          "name": "lunchinmycity",
-          "posts": 358300,
-          "views": 315800000,
-          "url": "https://www.tiktok.com/tag/lunchinmycity",
-          "change": "same",
-          "streak": 4
+          "name": "spotifywrapped",
+          "posts": 368100,
+          "views": 789100000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "down",
+          "delta": 1,
+          "streak": 5
         },
         {
           "rank": 3,
-          "name": "wrapped",
-          "posts": 20400,
-          "views": 63800000,
-          "url": "https://www.tiktok.com/tag/wrapped",
-          "change": "same",
-          "streak": 2
+          "name": "vlogmas",
+          "posts": 548800,
+          "views": 451400000,
+          "url": "https://www.tiktok.com/tag/vlogmas",
+          "change": "new",
+          "streak": 1
         }
       ],
       "songs": []
