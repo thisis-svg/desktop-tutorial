@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 16:00 JST",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09 14:22 JST",
+  "date": "2026-12-09",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -10,30 +10,29 @@
         {
           "rank": 1,
           "name": "リミックス",
-          "posts": 43400,
-          "views": 56300000,
+          "posts": 56600,
+          "views": 69600000,
           "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
           "change": "same",
-          "streak": 2
+          "streak": 3
         },
         {
           "rank": 2,
           "name": "jlpt",
-          "posts": 7800,
-          "views": 39100000,
+          "posts": 8700,
+          "views": 46400000,
           "url": "https://www.tiktok.com/tag/jlpt",
-          "change": "new",
-          "streak": 1
+          "change": "same",
+          "streak": 2
         },
         {
           "rank": 3,
           "name": "december",
-          "posts": 2000,
-          "views": 4000000,
+          "posts": 1900,
+          "views": 3800000,
           "url": "https://www.tiktok.com/tag/december",
-          "change": "down",
-          "delta": 1,
-          "streak": 5
+          "change": "same",
+          "streak": 6
         }
       ],
       "songs": []
@@ -43,31 +42,29 @@
         {
           "rank": 1,
           "name": "lunchinmycity",
-          "posts": 450500,
-          "views": 406400000,
+          "posts": 530100,
+          "views": 496700000,
           "url": "https://www.tiktok.com/tag/lunchinmycity",
-          "change": "up",
-          "delta": 1,
-          "streak": 5
+          "change": "same",
+          "streak": 6
         },
         {
           "rank": 2,
           "name": "spotifywrapped",
-          "posts": 368100,
-          "views": 789100000,
+          "posts": 407900,
+          "views": 850600000,
           "url": "https://www.tiktok.com/tag/spotifywrapped",
-          "change": "down",
-          "delta": 1,
-          "streak": 5
+          "change": "same",
+          "streak": 6
         },
         {
           "rank": 3,
           "name": "vlogmas",
-          "posts": 548800,
-          "views": 451400000,
+          "posts": 614500,
+          "views": 524100000,
           "url": "https://www.tiktok.com/tag/vlogmas",
-          "change": "new",
-          "streak": 1
+          "change": "same",
+          "streak": 2
         }
       ],
       "songs": []

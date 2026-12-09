@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-09",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "リミックス",
+          "posts": 56600,
+          "views": 69600000,
+          "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 2,
+          "name": "jlpt",
+          "posts": 8700,
+          "views": 46400000,
+          "url": "https://www.tiktok.com/tag/jlpt",
+          "change": "same",
+          "streak": 2
+        },
+        {
+          "rank": 3,
+          "name": "december",
+          "posts": 1900,
+          "views": 3800000,
+          "url": "https://www.tiktok.com/tag/december",
+          "change": "same",
+          "streak": 6
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "lunchinmycity",
+          "posts": 530100,
+          "views": 496700000,
+          "url": "https://www.tiktok.com/tag/lunchinmycity",
+          "change": "same",
+          "streak": 6
+        },
+        {
+          "rank": 2,
+          "name": "spotifywrapped",
+          "posts": 407900,
+          "views": 850600000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "same",
+          "streak": 6
+        },
+        {
+          "rank": 3,
+          "name": "vlogmas",
+          "posts": 614500,
+          "views": 524100000,
+          "url": "https://www.tiktok.com/tag/vlogmas",
+          "change": "same",
+          "streak": 2
+        }
+      ],
+      "songs": []
+    }
+  }
+}
