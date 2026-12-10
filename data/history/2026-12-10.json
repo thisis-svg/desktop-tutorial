@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-10",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "リミックス",
+          "posts": 73000,
+          "views": 87800000,
+          "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "same",
+          "streak": 4
+        },
+        {
+          "rank": 2,
+          "name": "jlpt",
+          "posts": 8700,
+          "views": 49200000,
+          "url": "https://www.tiktok.com/tag/jlpt",
+          "change": "same",
+          "streak": 3
+        },
+        {
+          "rank": 3,
+          "name": "fns歌謡祭",
+          "posts": 1900,
+          "views": 74700000,
+          "url": "https://www.tiktok.com/tag/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "spotifywrapped",
+          "posts": 432000,
+          "views": 878400000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped",
+          "change": "up",
+          "delta": 1,
+          "streak": 7
+        },
+        {
+          "rank": 2,
+          "name": "spotifywrapped2026",
+          "posts": 19100,
+          "views": 48100000,
+          "url": "https://www.tiktok.com/tag/spotifywrapped2026",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "wrapped",
+          "posts": 28200,
+          "views": 77700000,
+          "url": "https://www.tiktok.com/tag/wrapped",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}
