@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "リミックス",
+          "posts": 93400,
+          "views": 104800000,
+          "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "same",
+          "streak": 5
+        },
+        {
+          "rank": 2,
+          "name": "jlpt",
+          "posts": 8700,
+          "views": 49600000,
+          "url": "https://www.tiktok.com/tag/jlpt",
+          "change": "same",
+          "streak": 4
+        },
+        {
+          "rank": 3,
+          "name": "nature",
+          "posts": 7400,
+          "views": 11000000,
+          "url": "https://www.tiktok.com/tag/nature",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "iworeatie",
+          "posts": 22300,
+          "views": 47400000,
+          "url": "https://www.tiktok.com/tag/iworeatie",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 2,
+          "name": "nfl",
+          "posts": 1400000,
+          "views": 1500000000,
+          "url": "https://www.tiktok.com/tag/nfl",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "uhiworeatie",
+          "posts": 13900,
+          "views": 21700000,
+          "url": "https://www.tiktok.com/tag/uhiworeatie",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}

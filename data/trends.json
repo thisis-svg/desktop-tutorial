@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 18:15 JST",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11 19:50 JST",
+  "date": "2026-12-11",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -10,27 +10,27 @@
         {
           "rank": 1,
           "name": "リミックス",
-          "posts": 73000,
-          "views": 87800000,
+          "posts": 93400,
+          "views": 104800000,
           "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
           "change": "same",
-          "streak": 4
+          "streak": 5
         },
         {
           "rank": 2,
           "name": "jlpt",
           "posts": 8700,
-          "views": 49200000,
+          "views": 49600000,
           "url": "https://www.tiktok.com/tag/jlpt",
           "change": "same",
-          "streak": 3
+          "streak": 4
         },
         {
           "rank": 3,
-          "name": "fns歌謡祭",
-          "posts": 1900,
-          "views": 74700000,
-          "url": "https://www.tiktok.com/tag/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD",
+          "name": "nature",
+          "posts": 7400,
+          "views": 11000000,
+          "url": "https://www.tiktok.com/tag/nature",
           "change": "new",
           "streak": 1
         }
@@ -41,29 +41,28 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "spotifywrapped",
-          "posts": 432000,
-          "views": 878400000,
-          "url": "https://www.tiktok.com/tag/spotifywrapped",
-          "change": "up",
-          "delta": 1,
-          "streak": 7
+          "name": "iworeatie",
+          "posts": 22300,
+          "views": 47400000,
+          "url": "https://www.tiktok.com/tag/iworeatie",
+          "change": "new",
+          "streak": 1
         },
         {
           "rank": 2,
-          "name": "spotifywrapped2026",
-          "posts": 19100,
-          "views": 48100000,
-          "url": "https://www.tiktok.com/tag/spotifywrapped2026",
+          "name": "nfl",
+          "posts": 1400000,
+          "views": 1500000000,
+          "url": "https://www.tiktok.com/tag/nfl",
           "change": "new",
           "streak": 1
         },
         {
           "rank": 3,
-          "name": "wrapped",
-          "posts": 28200,
-          "views": 77700000,
-          "url": "https://www.tiktok.com/tag/wrapped",
+          "name": "uhiworeatie",
+          "posts": 13900,
+          "views": 21700000,
+          "url": "https://www.tiktok.com/tag/uhiworeatie",
           "change": "new",
           "streak": 1
         }
