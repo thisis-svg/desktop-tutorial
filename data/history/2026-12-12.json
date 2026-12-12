@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "regions": {
+    "JP": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "リミックス",
+          "posts": 117700,
+          "views": 123800000,
+          "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
+          "change": "same",
+          "streak": 6
+        },
+        {
+          "rank": 2,
+          "name": "jlpt",
+          "posts": 8500,
+          "views": 49000000,
+          "url": "https://www.tiktok.com/tag/jlpt",
+          "change": "same",
+          "streak": 5
+        },
+        {
+          "rank": 3,
+          "name": "leagueoflegends",
+          "posts": 22600,
+          "views": 9300000,
+          "url": "https://www.tiktok.com/tag/leagueoflegends",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    },
+    "US": {
+      "hashtags": [
+        {
+          "rank": 1,
+          "name": "nfl",
+          "posts": 1600000,
+          "views": 1500000000,
+          "url": "https://www.tiktok.com/tag/nfl",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
+        },
+        {
+          "rank": 2,
+          "name": "justgolive",
+          "posts": 19100,
+          "views": 17700000,
+          "url": "https://www.tiktok.com/tag/justgolive",
+          "change": "new",
+          "streak": 1
+        },
+        {
+          "rank": 3,
+          "name": "shopwithconfidence",
+          "posts": 56000,
+          "views": 36600000,
+          "url": "https://www.tiktok.com/tag/shopwithconfidence",
+          "change": "new",
+          "streak": 1
+        }
+      ],
+      "songs": []
+    }
+  }
+}

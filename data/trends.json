@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 19:50 JST",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12 19:54 JST",
+  "date": "2026-12-12",
   "period_days": 7,
   "source": "TikTok Creative Center",
   "is_sample": false,
@@ -10,27 +10,27 @@
         {
           "rank": 1,
           "name": "リミックス",
-          "posts": 93400,
-          "views": 104800000,
+          "posts": 117700,
+          "views": 123800000,
           "url": "https://www.tiktok.com/tag/%E3%83%AA%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9",
           "change": "same",
-          "streak": 5
+          "streak": 6
         },
         {
           "rank": 2,
           "name": "jlpt",
-          "posts": 8700,
-          "views": 49600000,
+          "posts": 8500,
+          "views": 49000000,
           "url": "https://www.tiktok.com/tag/jlpt",
           "change": "same",
-          "streak": 4
+          "streak": 5
         },
         {
           "rank": 3,
-          "name": "nature",
-          "posts": 7400,
-          "views": 11000000,
-          "url": "https://www.tiktok.com/tag/nature",
+          "name": "leagueoflegends",
+          "posts": 22600,
+          "views": 9300000,
+          "url": "https://www.tiktok.com/tag/leagueoflegends",
           "change": "new",
           "streak": 1
         }
@@ -41,28 +41,29 @@
       "hashtags": [
         {
           "rank": 1,
-          "name": "iworeatie",
-          "posts": 22300,
-          "views": 47400000,
-          "url": "https://www.tiktok.com/tag/iworeatie",
-          "change": "new",
-          "streak": 1
+          "name": "nfl",
+          "posts": 1600000,
+          "views": 1500000000,
+          "url": "https://www.tiktok.com/tag/nfl",
+          "change": "up",
+          "delta": 1,
+          "streak": 2
         },
         {
           "rank": 2,
-          "name": "nfl",
-          "posts": 1400000,
-          "views": 1500000000,
-          "url": "https://www.tiktok.com/tag/nfl",
+          "name": "justgolive",
+          "posts": 19100,
+          "views": 17700000,
+          "url": "https://www.tiktok.com/tag/justgolive",
           "change": "new",
           "streak": 1
         },
         {
           "rank": 3,
-          "name": "uhiworeatie",
-          "posts": 13900,
-          "views": 21700000,
-          "url": "https://www.tiktok.com/tag/uhiworeatie",
+          "name": "shopwithconfidence",
+          "posts": 56000,
+          "views": 36600000,
+          "url": "https://www.tiktok.com/tag/shopwithconfidence",
           "change": "new",
           "streak": 1
         }
